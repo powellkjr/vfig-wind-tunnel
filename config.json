@@ -1,0 +1,26 @@
+{
+  "mode": "indoor",
+  "probe": false,
+  "hz": 25,
+  "bus": 1,
+  "mux": "0x70",
+  "bme280": "0x76",
+  "channels": {
+    "contraction": {"type": "sdp810", "address": "0x25", "mux_channel": 0, "range_pa": 500},
+    "pitot": {"type": "sdp810", "address": "0x25", "mux_channel": 1, "range_pa": 500},
+    "gauge": {"type": "dlhr", "address": "0x29", "mux_channel": 2, "range_pa": 1245.4}
+  },
+  "fallback_environment": [20.0, 101325.0, 50.0],
+  "contraction_coefficient": {"indoor": null, "outdoor": null},
+  "deadband_pa": 0.2,
+  "tare_limit_pa": 10,
+  "tare_spread_pa": 1,
+  "record_video": true,
+  "buttons": {},
+  "camera_buttons": {"rotate": 5, "mirror": 6},
+  "camera_orientation": {"rotate": true, "mirror": false},
+  "equipment": {
+    "ap2_address": null,
+    "usb": null
+  }
+}
