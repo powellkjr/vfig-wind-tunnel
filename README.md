@@ -1,5 +1,7 @@
 # Raspberry Pi wind tunnel instrumentation
 
+The [modular sensor section](<cad/Modulare Sensor/README.md>) contains the editable Fusion master, print meshes, twelve-tap survey map, junction pressure pickup, design decisions and first-print instructions. It builds on the instrumentation and calibration approach documented below.
+
 Build the two velocity channels first. Use a temporary manometer to measure static suction with both fan setups, then add the third sensor for the full display. Commission the system with clean air before qualifying the pressure plumbing for your visualization fluid.
 
 ## Geometry and placement
